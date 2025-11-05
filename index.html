@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <h2>My Web App</h2>
+    <ul>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#todo">To-Do List</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTACT FORM SECTION -->
+  <section id="contact" class="section">
+    <div class="container">
+      <form id="contactForm" class="form">
+        <h2>📩 Contact Us</h2>
+        <p class="subtitle">We'd love to hear from you!</p>
+
+        <div class="input-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+          <small class="error-message"></small>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+          <small class="error-message"></small>
+        </div>
+
+        <div class="input-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Your message..." required></textarea>
+          <small class="error-message"></small>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="successMessage" class="success-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- TO-DO LIST SECTION -->
+  <section id="todo" class="section">
+    <div class="todo-container">
+      <h2>📝 My To-Do List</h2>
+      <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button id="addBtn">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 My Web App | Built with ❤️ using HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
